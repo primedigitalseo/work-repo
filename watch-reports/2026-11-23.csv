@@ -1,0 +1,6 @@
+market,client,domain,name,primaryCategory,city,state,rating,reviewsCount,mapsUrl,DR,verdict
+bluepeaks,Blue Peaks Roofing,activeacrepairexperts.com,Active AC Repair Experts,Air conditioning repair service,Denver,Colorado,5,7,https://www.google.com/maps?cid=12067331897213488205,0.0,PASS (DR < 7)
+bluepeaks,Blue Peaks Roofing,center-cityacrepairexperts.com,Center-City AC Repair Experts,Air conditioning repair service,Denver,Colorado,5,5,https://www.google.com/maps?cid=2009304232858330617,0.0,PASS (DR < 7)
+bluepeaks,Blue Peaks Roofing,selectacrepairexperts.com,Select AC Repair Experts,Air conditioning repair service,Lakewood,Colorado,5,3,https://www.google.com/maps?cid=18079380882970714448,0.0,PASS (DR < 7)
+bluepeaks,Blue Peaks Roofing,victoreplumbingco.com,Victor E Plumbing,Electrician,Aurora,Colorado,,,https://www.google.com/maps?cid=7805070608965184908,0.0,PASS (DR < 7)
+everclear,EverClear Pools & Spas,electricalsuppliesauthority.com,Electrical Supplies Authority,Utility contractor,Short Hills,New Jersey,,,https://www.google.com/maps?cid=10379130467105579066,0.0,PASS (DR < 7)
