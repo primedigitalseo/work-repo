@@ -1,0 +1,10 @@
+market,client,domain,name,primaryCategory,city,state,rating,reviewsCount,mapsUrl,DR,verdict
+bluepeaks,Blue Peaks Roofing,bay-sideacrepairpros.com,Bay-Side AC Repair Pros,Air conditioning repair service,Wheat Ridge,Colorado,5,7,https://www.google.com/maps?cid=6375946118422697861,0.0,PASS (DR < 7)
+conner,Conner Roofing,groetekesnursry.com,Groeteke's Nursery,Landscaper,Chesterfield,Missouri,5,4,https://www.google.com/maps?cid=14526887871735589315,0.0,PASS (DR < 7)
+ddb,DD&B Custom Home & Pool Builders,baldwinconstructions.com,Baldwin Construction,Contractor,Silverhill,Alabama,,,https://www.google.com/maps?cid=102704448550772733,0.0,PASS (DR < 7)
+dsh,DSH Homes and Pools,mlplumbersgroup.com,M Plumbers Group LLC,Plumber,Dallas,Texas,5,6,https://www.google.com/maps?cid=4434505170931842228,0.0,PASS (DR < 7)
+dsh,DSH Homes and Pools,5starplumbingace.com,5Star Plumbing Ace,Plumber,Dallas,Texas,5,3,https://www.google.com/maps?cid=11692102783502094731,0.0,PASS (DR < 7)
+dsh,DSH Homes and Pools,sterlingpestcontrol.website,Sterling Pest Control,Pest control service,Irving,Texas,5,3,https://www.google.com/maps?cid=531126904519587926,0.0,PASS (DR < 7)
+dsh,DSH Homes and Pools,kmcwedoeverything.com,Kenny Mac Care of Texas,Lawn care service,Dallas,Texas,,,https://www.google.com/maps?cid=16267305729027222328,0.0,PASS (DR < 7)
+dsh,DSH Homes and Pools,cutandsealed.com,Cut and Sealed LandScaping,Landscaper,Dallas,Texas,,,https://www.google.com/maps?cid=8080603451191060456,0.0,PASS (DR < 7)
+dsh,DSH Homes and Pools,doyleseweranddrainworks.com,Doyle Sewer & Drainworks,Plumber,Dallas,Texas,,,https://www.google.com/maps?cid=12004232239284247636,0.0,PASS (DR < 7)
