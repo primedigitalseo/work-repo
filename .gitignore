@@ -1,3 +1,4 @@
 .hsb-state/
 __pycache__/
 *.pyc
+outreach/
